@@ -4,15 +4,30 @@
 ```bash
 git clone https://github.com/username/expense-tracker.git
 cd expense-tracker
-npm install
+pnpm install
+```
 
 ## Run
 ```bash
-npm run dev
+pnpm run dev
+```
 
 ## Build
 ```bash
-npm run build
-npm run start
+pnpm run build
+pnpm run start
+```
+
+## Database Setup
+
+* Create a Neon DB account: https://neon.tech
+
+* Add DATABASE_URL to .env.
+
+* Run migrations:
+
+```bash
+pnpm prisma migrate dev
+```
 
 
