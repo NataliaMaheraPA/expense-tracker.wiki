@@ -1,6 +1,4 @@
-Expense Tracker
-
-Welcome to the **Expense Tracker** project!  
+# Welcome to the **Expense Tracker** project!  
 This app helps users track expenses, analyze spending habits, and visualize financial data.
 
 ## 🔹 Quick Links
