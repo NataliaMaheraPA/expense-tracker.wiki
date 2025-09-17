@@ -1,21 +1,7 @@
 # This document describes the folder structure used in the project.
 ## The goal is to clearly separate feature-specific and reusable code.
 
-Rules of usage
-
-features/ — everything tied to one page/domain, not reused elsewhere.
-
-components/ — general, reusable UI components.
-
-hooks/ — generic reusable hooks (moved out of components/).
-
-shared-animations/ — reusable animations with their own types, hooks, utils, constants.
-
-constants/ — global constants or config, not page-specific.
-
-Subfolders (hooks/, utils/, constants.ts) are optional → create only if logic requires.
-
-index.ts files must stay minimal and clear → only re-exports or main entry logic.
+## Rules of usage
 
 ```txt
 /.
