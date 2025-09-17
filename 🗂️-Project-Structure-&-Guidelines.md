@@ -34,6 +34,7 @@
 │     ├─ types.ts
 │     └─ utils/
 ├─ hooks/                 # General reusable hooks
+├─ utils/                 # General reusable utils
 ├─ shared-animations/     # Animations reused across pages
 │  └─ AnimationName/
 │     ├─ constants.ts
