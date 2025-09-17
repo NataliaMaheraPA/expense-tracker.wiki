@@ -17,6 +17,7 @@ Subfolders (hooks/, utils/, constants.ts) are optional → create only if logic 
 
 index.ts files must stay minimal and clear → only re-exports or main entry logic.
 
+```txt
 /.
 ├─ hooks/                 # General reusable hooks
 ├─ features/              # Page/domain-specific logic (not reusable)
@@ -43,6 +44,7 @@ index.ts files must stay minimal and clear → only re-exports or main entry log
 │     ├─ utils/           # Only if logic requires
 │     └─ constants.ts     # Only if logic requires
 ├─ constants/             # Global constants and general logic
+```
 
 
 
