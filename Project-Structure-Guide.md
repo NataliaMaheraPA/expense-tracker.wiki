@@ -19,31 +19,31 @@ index.ts files must stay minimal and clear → only re-exports or main entry log
 
 ```txt
 /.
-├─ hooks/                 # General reusable hooks
+├─ components/            # General reusable components
+├─ constants/             # Global constants and general logic
 ├─ features/              # Page/domain-specific logic (not reusable)
 │  └─ SomePage/
 │     ├─ animations/      # Page-only animations (create if needed)
 │     │  └─ AnimationName/
+│     │     ├─ constants.ts    # Only if logic requires
+│     │     ├─ hooks/          # Only if logic requires
 │     │     ├─ index.ts        # Keep minimal & clean
 │     │     ├─ types.ts        # Types/interfaces
-│     │     ├─ hooks/          # Only if logic requires
-│     │     ├─ utils/          # Only if logic requires
-│     │     └─ constants.ts    # Only if logic requires
+│     │     └─ utils/          # Only if logic requires
 │     ├─ components/      # Components related only to this page
-│     ├─ hooks/           # Page-specific hooks (if needed)
-│     ├─ utils/           # Page-specific utilities (if needed)
 │     ├─ constants.ts     # Page-specific constants
+│     ├─ hooks/           # Page-specific hooks (if needed)
+│     ├─ index.ts         # Keep minimal & clear
 │     ├─ types.ts         # Page-specific types/interfaces
-│     └─ index.ts         # Keep minimal & clear
-├─ components/            # General reusable components
+│     └─ utils/           # Page-specific utilities (if needed)
+├─ hooks/                 # General reusable hooks
 ├─ shared-animations/     # Animations reused across multiple pages
 │  └─ AnimationName/
+│     ├─ constants.ts     # Only if logic requires
+│     ├─ hooks/           # Only if logic requires
 │     ├─ index.ts         # Keep minimal & clean
 │     ├─ types.ts         # Types/interfaces
-│     ├─ hooks/           # Only if logic requires
-│     ├─ utils/           # Only if logic requires
-│     └─ constants.ts     # Only if logic requires
-├─ constants/             # Global constants and general logic
+│     └─ utils/           # Only if logic requires
 ```
 
 
