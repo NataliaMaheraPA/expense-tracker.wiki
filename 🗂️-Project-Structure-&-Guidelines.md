@@ -1,4 +1,4 @@
-## Naming Conventions
+## 🏷️ Naming Conventions
 
 ### Folders
 * kebab-case → user-profile/, checkout-summary/
@@ -13,7 +13,7 @@
 
 👉 Subfolders (hooks/, utils/, constants.ts) are optional — create only if logic requires.
 
-## Folder Structure
+## 📁 Folder Structure
 ```txt
 /.
 ├─ components/            # Reusable UI components
@@ -43,7 +43,7 @@
 │     └─ utils/
 ```
 
-## Code Guidelines
+## 📐 Code Guidelines
 
 * Keep components small.
 * If you use more than 2 hooks in a component → extract into a custom hook.
