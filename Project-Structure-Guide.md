@@ -23,7 +23,7 @@ index.ts files must stay minimal and clear → only re-exports or main entry log
 ├─ constants/             # Global constants and general logic
 ├─ features/              # Page/domain-specific logic (not reusable)
 │  └─ SomePage/
-│     ├─ animations/      # Page-only animations (create if needed)
+│     ├─ animations/      # Page-only animations
 │     │  └─ AnimationName/
 │     │     ├─ constants.ts    # Only if logic requires
 │     │     ├─ hooks/          # Only if logic requires
