@@ -45,3 +45,4 @@ index.ts files must stay minimal and clear → only re-exports or main entry log
 ├─ constants/             # Global constants and general logic
 
 
+
