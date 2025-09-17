@@ -1,15 +1,15 @@
 ## Naming Conventions
 
 ### Folders
-> kebab-case → user-profile/, checkout-summary/
-> Components use PascalCase → Button/, Modal/
+* kebab-case → user-profile/, checkout-summary/
+* Components use PascalCase → Button/, Modal/
 
 ### Files
-> index.tsx → main entry, keep minimal (re-exports or main component only)
-> types.ts → props/interfaces
-> constants.ts → constants specific to scope
-> useSomething.ts → local hooks (used only within component/folder)
-> ComponentName.module.css → styles (CSS Modules)
+* index.tsx → main entry, keep minimal (re-exports or main component only)
+* types.ts → props/interfaces
+* constants.ts → constants specific to scope
+* useSomething.ts → local hooks (used only within component/folder)
+* ComponentName.module.css → styles (CSS Modules)
 
 👉 Subfolders (hooks/, utils/, constants.ts) are optional — create only if logic requires.
 
